@@ -1,0 +1,7 @@
+# O registro REAL de projetos é de quem usa — não vai para o repositório.
+obra.projetos.json
+
+# Estado de execução da obra (tarefas, papéis e prompts gerados em tempo de execução).
+.herdr-obra-*
+.obra-*
+node_modules/

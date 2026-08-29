@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "meu-app",
+    "nome": "Meu App",
+    "dir": "meu-app",
+    "palavras": ["carrinho", "checkout", "assinatura", "cupom"]
+  },
+  {
+    "slug": "meu-site",
+    "nome": "Site institucional",
+    "dir": "meu-site",
+    "palavras": ["landing", "blog", "seo", "formulário de contato"]
+  }
+]
